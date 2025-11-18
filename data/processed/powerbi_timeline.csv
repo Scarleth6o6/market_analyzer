@@ -1,0 +1,30 @@
+Ethnicity,Event,Month,Description,Event_Type,Month_Name
+Filipino,Christmas Season,9,Extended Christmas celebration starting in September,Cultural,September
+Filipino,Christmas Season,10,Extended Christmas celebration starting in September,Cultural,October
+Filipino,Christmas Season,11,Extended Christmas celebration starting in September,Cultural,November
+Filipino,Christmas Season,12,Extended Christmas celebration starting in September,Cultural,December
+Filipino,Flores de Mayo,5,Flower festival honoring the Virgin Mary,Cultural,May
+Filipino,Independence Day,6,Philippine Independence Day celebrations,Cultural,June
+Chinese,Chinese New Year,1,Lunar New Year celebrations with family gatherings,Cultural,January
+Chinese,Chinese New Year,2,Lunar New Year celebrations with family gatherings,Cultural,February
+Chinese,Mid-Autumn Festival,9,Mooncake festival celebrating harvest and family unity,Cultural,September
+Chinese,Dragon Boat Festival,6,Dragon boat races and zongzi (rice dumplings),Cultural,June
+South Asian,Diwali,10,Festival of lights celebrating victory of light over darkness,Cultural,October
+South Asian,Diwali,11,Festival of lights celebrating victory of light over darkness,Cultural,November
+South Asian,Holi,3,Festival of colors celebrating spring and love,Cultural,March
+South Asian,Eid al-Fitr,4,Celebration marking the end of Ramadan fasting,Cultural,April
+South Asian,Eid al-Fitr,5,Celebration marking the end of Ramadan fasting,Cultural,May
+Latin American,Día de los Muertos,11,Day of the Dead honoring deceased ancestors,Cultural,November
+Latin American,Cinco de Mayo,5,Celebration of Mexican heritage and culture,Cultural,May
+Latin American,Carnaval,2,Pre-Lenten festival with parades and celebrations,Cultural,February
+Latin American,Carnaval,3,Pre-Lenten festival with parades and celebrations,Cultural,March
+Latin American,Fiestas Patrias,9,"Chilean Independence celebrations - fondas, cueca dancing, and traditional food",Cultural,September
+Latin American,Día del Completo,5,"Chilean hot dog day - loaded hot dogs with avocado, tomato, and mayo",Cultural,May
+Latin American,Día del Churrasco,6,Chilean steak sandwich day - traditional steak sandwiches,Cultural,June
+Latin American,Día de la Empanada,8,Chilean empanada day - baked empanadas with pino filling,Cultural,August
+Latin American,Hispanic Heritage Month,9,Celebration of Hispanic cultures across Latin America,Cultural,September
+Latin American,Hispanic Heritage Month,10,Celebration of Hispanic cultures across Latin America,Cultural,October
+Ukrainian,Orthodox Christmas,1,Christmas celebration following Julian calendar,Cultural,January
+Ukrainian,Easter,4,Orthodox Easter with traditional foods and rituals,Cultural,April
+Ukrainian,Easter,5,Orthodox Easter with traditional foods and rituals,Cultural,May
+Ukrainian,Ukrainian Independence Day,8,Celebration of Ukrainian state independence,Cultural,August

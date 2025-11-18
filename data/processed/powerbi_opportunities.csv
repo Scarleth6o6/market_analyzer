@@ -1,0 +1,16 @@
+type,ethnicity,reason,priority
+cultural_event,English,Comunidad significativa (13.1% de población),high
+cultural_event,Scottish,Comunidad significativa (11.6% de población),high
+cultural_event,German,Comunidad significativa (11.4% de población),high
+cultural_event,Irish,Comunidad significativa (10.7% de población),high
+cultural_event,Ukrainian,Comunidad significativa (9.2% de población),medium
+cultural_event,South Asian,Comunidad significativa (11.4% de población),high
+cultural_event,Chinese,Comunidad significativa (5.9% de población),medium
+cultural_event,Black,Comunidad significativa (7.5% de población),medium
+cultural_event,Filipino,Comunidad significativa (7.0% de población),medium
+generational_event,kids_0_14,Alta población en rango kids_0_14 (18.2%),medium
+generational_event,young_adults_20_34,Alta población en rango young_adults_20_34 (23.0%),high
+generational_event,adults_35_49,Alta población en rango adults_35_49 (22.1%),high
+generational_event,mature_adults_50_64,Alta población en rango mature_adults_50_64 (17.6%),medium
+generational_event,seniors_65_plus,Alta población en rango seniors_65_plus (13.7%),medium
+combined_opportunity,Filipino_young_adults,Comunidad filipina joven significativa,high
