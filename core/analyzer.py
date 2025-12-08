@@ -1,7 +1,7 @@
 from market_analyzer.demographics.profiler import get_demographic_profile, analyze_demographic_opportunities
-from cultural_calendar.cultural_calendar import find_events_for_opportunities
-from business.recommendation_engine import generate_business_recommendations
-from cultural_calendar.cultural_calendar import generate_timeline_data
+from market_analyzer.cultural_calendar.cultural_calendar import find_events_for_opportunities
+from market_analyzer.business.recommendation_engine import generate_business_recommendations
+from market_analyzer.cultural_calendar.cultural_calendar import generate_timeline_data
 import pandas as pd
 
 def export_for_powerbi(demographic_profile, opportunities, events_timeline, monthly_events):
